@@ -1,0 +1,17 @@
+@keyframes ie-panel {from{opacity:.25;translate:0 -4px}to{opacity:1;translate:0 0}}
+@keyframes ie-feedback {from{opacity:.3}to{opacity:1}}
+:where(.btn,#dock a,a[href^="tel:"],a[href*="wa.me"],a[href$=".vcf"]):active{scale:.975}
+#nav.open,.ic-dialog[open]{animation:ie-panel 170ms ease-out}
+#menu[aria-expanded=true] span{transform:none!important}
+#menu span{display:inline-block;text-align:center}
+.output:not([hidden]){animation:ie-feedback 180ms ease-out}
+details>summary.with-chevron{position:relative}
+details>summary.with-chevron::marker{color:transparent}
+.ie-chevron{position:absolute;top:var(--ie-top);left:var(--ie-left);width:.42em;height:.42em;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(-45deg);transition:transform 150ms ease;pointer-events:none}
+details[open]>summary .ie-chevron{transform:rotate(45deg)}
+.ic-zoom{position:relative}
+.ic-zoom::after{content:'⤢ View larger';position:absolute;top:8px;right:8px;color:white;background:#10293eeb;border-radius:5px;padding:5px 8px;font:600 12px/1.3 system-ui;pointer-events:none}
+.ie-arrow{display:inline-block;transition:translate 150ms ease}
+@media(hover:hover){:is(a.sp-card,.solution-feature,.service-path-card):hover .ie-arrow{translate:3px 0}}
+:is(a.sp-card,.solution-feature,.service-path-card):is(:focus-within,:active) .ie-arrow{translate:3px 0}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}a:active,button:active{scale:1!important}}

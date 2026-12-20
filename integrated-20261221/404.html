@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | INDOCHIL ENGINEERING</title><link rel="stylesheet" href="/indochil-visual-preview/integrated-20261221/style.css"><style>main .b-wa{background:#126b46;color:white}main p:last-child{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}</style><script id="indochil-preview-safety">
+(function(){
+const prefix='/indochil-visual-preview/integrated-20261221';
+const originalFetch=window.fetch.bind(window);
+window.fetch=function(resource,options){
+let url=typeof resource==='string'?resource:(resource&&resource.url)||'';
+if(url.includes('/api/enquiry'))return Promise.reject(new Error('Preview safety: enquiry submission disabled'));
+if(typeof resource==='string'&&resource.startsWith('/')&&!resource.startsWith('//'))resource=prefix+resource;
+return originalFetch(resource,options);
+};
+const oldOpen=XMLHttpRequest.prototype.open;
+XMLHttpRequest.prototype.open=function(method,url,...rest){
+if(String(url).includes('/api/enquiry'))throw Error('Preview safety: enquiry submission disabled');
+if(typeof url==='string'&&url.startsWith('/')&&!url.startsWith('//'))url=prefix+url;
+return oldOpen.call(this,method,url,...rest);
+};
+document.addEventListener('submit',function(e){
+const f=e.target;
+if(f.matches('#enq,#booking-form,#form-urgent,#form-planned')||(f.getAttribute('action')||'').includes('/api/enquiry')){
+e.preventDefault();e.stopImmediatePropagation();alert('Private design preview only — no enquiry was submitted.');
+}
+},true);
+})();
+</script></head><body><div role="status" style="position:relative;z-index:99999;padding:9px 15px;text-align:center;font:600 13px/1.4 system-ui;background:#103953;color:#fff">INDOCHIL · INTEGRATED DESIGN PREVIEW · No bookings or enquiries are sent · Live website unchanged</div><main style="padding:80px 20px;max-width:760px;margin:auto;text-align:center"><img alt="INDOCHIL ENGINEERING" src="/indochil-visual-preview/integrated-20261221/assets/logo.webp" width="220"><h1 style="margin-top:30px">Page not found</h1><p>That page does not exist. Visit our homepage or contact INDOCHIL ENGINEERING.</p><p><a class="btn b-call" href="/indochil-visual-preview/integrated-20261221/">Back to Home</a> <a class="btn b-wa" href="https://wa.me/918668434674">WhatsApp Us</a></p></main></body></html>

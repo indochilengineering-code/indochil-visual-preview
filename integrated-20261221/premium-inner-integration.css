@@ -1,0 +1,58 @@
+/* INDOCHIL · non-production integration branch · inner-page visual layer.
+   Scope: body.premium-inner-phase1 on Services and Contact only.
+   Existing content, metadata, scripts and forms remain authoritative. */
+body.service-page.premium-inner-phase1 {
+  --premium-ink: #0a1d34;
+  --premium-teal: #28c9b9;
+  background: #f2f7f9;
+}
+body.service-page.premium-inner-phase1 .sp-hero {
+  background: linear-gradient(125deg,#07172a 0%,#102c4b 65%,#104451 100%);
+  color: #f3fbff;
+}
+body.service-page.premium-inner-phase1 .sp-hero h1 {
+  color: #fff;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+body.service-page.premium-inner-phase1 .sp-hero p {
+  color: #dceaf2;
+}
+body.service-page.premium-inner-phase1 .sp-hero a {
+  border-radius: 10px;
+}
+body.service-page.premium-inner-phase1 .sp-kicker {
+  color: #80e8d6;
+}
+body.service-page.premium-inner-phase1 .sp-section {
+  padding-block: clamp(34px,5vw,66px);
+}
+body.service-page.premium-inner-phase1 .sp-card {
+  border-radius: 16px;
+  border: 1px solid #d1e0e6;
+  box-shadow: 0 11px 30px rgba(9,34,56,.07);
+  transition: transform .18s ease,box-shadow .18s ease;
+}
+body.service-page.premium-inner-phase1 .sp-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 38px rgba(9,34,56,.12);
+}
+body.service-page.premium-inner-phase1 .sp-contact {
+  border-radius: 15px;
+}
+body.service-page.premium-inner-phase1 .sp-section .btns a,
+body.service-page.premium-inner-phase1 .sp-hero .btns a {
+  border-radius: 10px;
+  min-height: 44px;
+}
+body.service-page.premium-inner-phase1 .sp-section h2 {
+  color: #0c2a43;
+  letter-spacing: -.02em;
+}
+@media(max-width:760px) {
+  body.service-page.premium-inner-phase1 .sp-card {border-radius: 13px;}
+  body.service-page.premium-inner-phase1 .sp-section {padding-block: 32px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  body.service-page.premium-inner-phase1 .sp-card {transition: none;}
+}

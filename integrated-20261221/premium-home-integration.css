@@ -1,0 +1,86 @@
+/* INDOCHIL premium integration — Phase 1: homepage visual polish.
+   Layered onto existing production design. No SEO, analytics, form, or JS changes. */
+body.home-premium .site-header {
+  background: linear-gradient(115deg,#081728 0%,#112944 75%,#102c42 100%);
+  box-shadow: 0 12px 32px rgba(5,17,34,.17);
+}
+body.home-premium .site-header .utility {
+  background: rgba(3,13,25,.32);
+}
+body.home-premium .site-header .nav-shell {
+  border-radius: 0;
+}
+body.home-premium .site-header #nav a {
+  border-radius: 9px;
+  transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+body.home-premium .site-header #nav a:hover,
+body.home-premium .site-header #nav a:focus-visible {
+  background: rgba(41,205,190,.14);
+  box-shadow: inset 0 0 0 1px rgba(74,220,204,.30);
+}
+body.home-premium #home {
+  background: linear-gradient(150deg,#071829 0%,#122e4c 58%,#0b3b49 100%);
+  color: #f1f8fb;
+}
+body.home-premium #home .hero-copy {
+  position: relative;
+}
+body.home-premium #home h1,
+body.home-premium #home .hero-copy h1 {
+  color: #f9fcff;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+body.home-premium #home h1 .ice {
+  color: #5ce0cc;
+}
+body.home-premium #home .lead {
+  color: #d4e3ed;
+  max-width: 63ch;
+}
+body.home-premium #home .eyebrow-dark {
+  color: #89e9d8;
+}
+body.home-premium #home .hero-photo {
+  border-radius: 21px;
+  overflow: hidden;
+  box-shadow: 0 25px 70px rgba(0,7,19,.35);
+}
+body.home-premium #home .hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+body.home-premium #home .btns .btn {
+  border-radius: 12px;
+  min-height: 47px;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+body.home-premium #home .btns .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.18);
+}
+body.home-premium #home .btns .b-line {
+  border-color: rgba(172,231,229,.6);
+  color: #f8ffff;
+  background: rgba(255,255,255,.07);
+}
+body.home-premium #home .btns .b-call {
+  color: #062d31;
+  background: #5fe0c7;
+  border-color: #5fe0c7;
+}
+body.home-premium #home .hero-caption {
+  border-radius: 0 0 16px 16px;
+}
+@media(max-width:760px) {
+  body.home-premium #home .hero-shell { gap: 24px; }
+  body.home-premium #home .hero-photo { border-radius: 16px; }
+  body.home-premium #home .btns .btn { width: 100%; justify-content: center; }
+}
+@media(prefers-reduced-motion:reduce) {
+  body.home-premium #home .btns .btn,
+  body.home-premium .site-header #nav a { transition: none; }
+}

@@ -1,0 +1,57 @@
+/* Premium service pages: additive, separate from existing homepage styles */
+:root{color-scheme:light dark}body.service-page{padding-bottom:76px}.service-page .wrap{max-width:1200px}.service-page header .wrap{height:auto;min-height:76px;gap:14px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}.service-page nav{display:flex;position:static;flex-wrap:wrap;gap:8px 20px;padding:0;background:none;box-shadow:none}.service-page nav a{margin:0;padding:8px 0;border:0;font-size:14px}.service-page .logo img{height:46px}.sp-hero{background:radial-gradient(ellipse at 90% 15%,#164c5c,transparent 60%),#081c35;color:#fff;padding:clamp(42px,7vw,92px) 0}.sp-hero h1{color:#fff;font-size:clamp(34px,5vw,62px);letter-spacing:-.04em;line-height:1.08;max-width:820px}.sp-hero p{color:#dce9f3;max-width:760px;font-size:clamp(16px,2vw,19px)}.sp-crumb{font-size:13px;color:#c1d5e6;margin-bottom:28px}.sp-crumb a{color:inherit}.sp-kicker{font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#83e4d4;font-weight:700;margin-bottom:12px}.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}.sp-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;text-decoration:none;box-shadow:0 8px 24px #0b25450c}.sp-card h2,.sp-card h3{font-size:21px}.sp-card p{color:var(--muted);margin:12px 0}.sp-card[href]:hover{border-color:var(--teal);transform:translateY(-2px)}.sp-card span{color:var(--teal2);font-weight:700}.sp-section{padding:clamp(32px,5vw,64px) 0}.sp-section h2{margin-bottom:20px}.sp-steps{padding-left:24px}.sp-steps li{padding:10px 0}.sp-contact{background:#0b2545;color:#fff;border-radius:20px;padding:clamp(24px,5vw,48px)}.sp-contact h2{color:#fff}.sp-contact p{color:#dce9f3}.sp-contact .btns{margin-top:20px}.sp-footer{padding:28px 0;background:#071a33;color:#dce9f3}.sp-footer a{color:#fff}.sp-dock{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;gap:10px;padding:10px max(14px,env(safe-area-inset-left)) max(10px,env(safe-area-inset-bottom));background:#071a33;justify-content:center}.sp-dock a{flex:1;max-width:250px}.service-page .b-wa{background:#087e40}.service-page .btn{white-space:normal;text-align:center}.sp-service-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:24px 0}.sp-service-links a{display:block;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;font-weight:650;color:var(--h)}.sp-service-links a:hover{border-color:var(--teal)}@media(max-width:600px){.service-page header .wrap{gap:8px}.service-page nav{width:100%;gap:8px 18px}.service-page nav a{font-size:13px}.sp-hero .btns{display:grid;grid-template-columns:1fr 1fr}.sp-hero .btns .btn{padding:0 10px}.sp-card{padding:20px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* Standalone pages do not load the homepage animation script. */
+.service-page .rv{opacity:1;transform:none;transition:none}.service-page .sp-contact a:not(.btn){color:#fff}.service-page .person-links a{overflow-wrap:anywhere}.service-page .sp-dock .btn{min-width:0;padding-inline:12px}
+
+/* Enterprise visual system: consistent with redesigned homepage. */
+body.service-page{--navy:#19212c;--navy2:#293647;--teal:#2359d4;--teal2:#1748b5;--orange:#f1b64b;--bg:#fff;--alt:#f2f4f6;--text:#202833;--muted:#505b69;--card:#fff;--line:#dce1e7;--h:#151b24;color-scheme:light;background:#fff;color:#202833}
+.service-page .wrap{max-width:1320px;padding-inline:clamp(20px,5vw,68px)}
+.service-page header{background:#fff;color:#151b24;box-shadow:0 1px 0 #dce1e7;top:0}
+.service-page header .wrap{min-height:88px;gap:16px}
+.service-page .logo{background:transparent;padding:0;gap:10px}
+.service-page .logo::after{content:"INDOCHIL ENGINEERING";font-size:13px;letter-spacing:.06em;font-weight:800;max-width:110px;line-height:1.35;color:#19212c}
+.service-page nav a{color:#253141;font-weight:650}.service-page nav a:hover{color:#1748b5}
+.service-page .sp-hero{background:#19212c;position:relative;overflow:hidden;border-bottom:8px solid #2359d4}
+.service-page .sp-hero::after{content:"";position:absolute;inset:0 0 0 65%;pointer-events:none;background:repeating-linear-gradient(135deg,transparent 0 35px,#ffffff0b 36px 37px)}
+.service-page .sp-hero .wrap{position:relative;z-index:1}.service-page .sp-hero h1{font-size:clamp(36px,6vw,76px);letter-spacing:-.055em;line-height:1.06}
+.service-page .sp-kicker{color:#a8c0ff}.service-page .sp-crumb{color:#c7d0dd}
+.service-page h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.04em}
+.service-page .sp-card,.service-page .sp-contact,.service-page details,.service-page .fc,.service-page .c4{border-radius:4px;box-shadow:none}
+.service-page .sp-card{border-top:3px solid #2359d4;padding:clamp(18px,3vw,30px)}
+.service-page .sp-card h3{font-size:clamp(19px,2vw,24px);letter-spacing:-.02em}
+.service-page .sp-section{padding-block:clamp(44px,6vw,88px)}
+.service-page .sp-contact,.service-page .sp-footer,.service-page .sp-dock{background:#19212c}
+.service-page .btn{border-radius:4px;font-size:14px}.service-page .b-call{background:#2359d4;color:#fff}.service-page .b-wa{background:#087b48;color:#fff}
+.service-page .sp-dock .btn{min-width:0}.service-page .rv{opacity:1;transform:none}
+@media(max-width:600px){.service-page header .wrap{min-height:72px;padding-block:12px;gap:10px}.service-page .logo img{height:42px}.service-page nav{width:100%;justify-content:space-between;gap:6px 10px}.service-page nav a{font-size:12px;padding:6px 0}.service-page .sp-hero .btns{grid-template-columns:1fr}.service-page .sp-hero::after{inset:0 0 0 80%}}
+
+.directory-heading{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;margin-bottom:30px}.directory-heading img{width:100%;max-height:220px;object-fit:cover;display:block}.directory-heading h2{margin-bottom:0}.service-technical{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}.service-technical>div{min-width:0}.service-technical figure{margin:0}.service-technical img{width:100%;max-height:360px;object-fit:cover;display:block}.service-technical figcaption{font-size:12px;color:var(--muted);margin-top:8px}.service-technical li{padding:7px 0}.service-page .sp-card a{color:#1748b5}.case-scope{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px 0}.case-scope .sp-card span{font-size:12px;letter-spacing:.1em}.service-page .sp-section .sub{max-width:760px}
+@media(max-width:700px){.directory-heading,.service-technical,.case-scope{grid-template-columns:1fr;gap:16px}.directory-heading img{max-height:210px}}
+
+/* Signature INDOCHIL editorial identity across every standalone page. */
+body.service-page{--navy:#101e2b;--navy2:#1c3343;--teal:#ac5c24;--teal2:#94501e;--orange:#e3aa64;--bg:#f9f8f4;--alt:#efeee8;--text:#192832;--muted:#53616a;--card:#fff;--line:#d7d9d5;--h:#101e2b;background:#f9f8f4;color:#192832;font:16px/1.7 Manrope,Arial,sans-serif}
+.service-page h1,.service-page h2,.service-page h3{font-family:"Space Grotesk",Manrope,Arial,sans-serif;font-weight:600;letter-spacing:-.04em}
+.service-page .wrap{max-width:1440px;padding-inline:clamp(20px,5vw,76px)}
+.service-page header{background:#f9f8f4;border-bottom:1px solid #d7d9d5;box-shadow:none}
+.service-page .logo::after{content:none}.service-page .logo img{height:65px;width:auto;max-width:105px;object-fit:contain}
+.service-page nav a{font-weight:700;color:#101e2b}.service-page nav a:hover{color:#94501e}
+.service-page .sp-hero{background:#101e2b;border-bottom:4px solid #ac5c24}
+.service-page .sp-hero h1{font-size:clamp(38px,6.3vw,82px);font-weight:600;line-height:1.02;letter-spacing:-.05em;max-width:980px}
+.service-page .sp-hero .sp-kicker{color:#e3aa64}.service-page .sp-hero .sp-crumb{color:#c6d0d5}
+.service-page .sp-hero p{color:#e1e7e9}.service-page .sp-hero .b-call,.service-page .sp-contact .b-call{background:#e3aa64;color:#101e2b}
+.service-page .sp-hero .b-wa{background:#126646;color:#fff}
+.service-page .sp-card{border:1px solid #d7d9d5;border-top:3px solid #ac5c24;border-radius:0}
+.service-page .sp-card span,.service-page .sp-card a,.service-page .eye{color:#94501e}
+.service-page .sp-section{padding-block:clamp(48px,7vw,100px)}
+.service-page .sp-contact,.service-page .sp-footer,.service-page .sp-dock{background:#101e2b}
+.service-page .btn{font-family:Manrope,Arial,sans-serif;border-radius:2px;font-size:13px;font-weight:800}
+.service-page .b-call{background:#101e2b;color:#fff}.service-page .b-wa{background:#126646;color:#fff}
+.service-page .sp-dock .btn{border:1px solid #ffffff33}
+.service-page .sp-card[href]:hover{border-color:#ac5c24}
+.service-page .directory-heading img,.service-page .service-technical img{border-radius:0}
+.service-page details{border-radius:2px}.service-page .avatar{border-color:#ac5c24}
+@media(max-width:600px){.service-page .logo img{height:48px}.service-page .sp-hero h1{font-size:clamp(36px,9vw,52px)}}
+
+.sp-hero .btns a[data-booking-placement]{grid-column:1/-1;color:#fff;border:1px solid #b4dce9;background:#123e58}
+.sp-hero .btns a[data-booking-placement]:is(:hover,:focus-visible){background:#175d72}
+.service-technical > *, .directory-heading > *{min-width:0}

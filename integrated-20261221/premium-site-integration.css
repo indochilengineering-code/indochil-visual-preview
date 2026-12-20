@@ -1,0 +1,46 @@
+/* INDOCHIL • isolated premium integration, pre-live release candidate.
+   Additive visual skin only: intentionally no changes to analytics, booking,
+   calculator form controls, canonical metadata or route behavior. */
+body.premium-site {
+  --ie-ink:#0a1e34;
+  --ie-deep:#071827;
+  --ie-navy:#102e4d;
+  --ie-teal:#0b817c;
+  --ie-mint:#5bdbcc;
+}
+body.premium-site.service-page .sp-hero,
+body.premium-site .sp-hero {
+  background:linear-gradient(125deg,#071827,#102d4b 62%,#11414b);
+  color:#f2f9ff;
+}
+body.premium-site .sp-hero h1 {color:#fff;letter-spacing:-.026em;text-wrap:balance}
+body.premium-site .sp-hero p {color:#d9e8f1}
+body.premium-site .sp-kicker {color:#88eadb}
+body.premium-site .sp-hero .btns a {border-radius:11px;min-height:44px}
+body.premium-site .sp-card {
+  border-radius:16px;
+  border-color:#d5e3e8;
+  box-shadow:0 11px 30px rgba(9,34,56,.065);
+}
+body.premium-site .sp-card a:focus-visible,
+body.premium-site .sp-hero a:focus-visible,
+body.premium-site .sp-dock a:focus-visible {
+  outline:3px solid #2dd4bf;outline-offset:3px;
+}
+body.premium-site .directory-heading h2 {letter-spacing:-.02em}
+body.premium-site .sp-section {scroll-margin-top:90px}
+body.premium-site .ie-next {border-radius:14px}
+body.premium-site .sp-footer {background-color:#081c30}
+body.premium-site .sp-footer a:focus-visible{outline:2px solid #5bdbcc;outline-offset:3px}
+/* Universal page surface remains conservative around interactive calculators. */
+body.premium-site .tool-layout,body.premium-site .calculator,body.premium-site form {
+  max-width:100%;
+}
+body.premium-site .sp-contact {border-radius:15px}
+@media(max-width:760px){
+ body.premium-site .sp-card {border-radius:13px}
+ body.premium-site .sp-section {scroll-margin-top:60px}
+}
+@media(prefers-reduced-motion:reduce){
+ body.premium-site .sp-card,body.premium-site .sp-hero a {transition:none}
+}

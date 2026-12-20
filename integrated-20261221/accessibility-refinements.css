@@ -1,0 +1,27 @@
+/* INDOCHIL accessibility refinement — preview branch only.
+   Fixes verified Lighthouse/Axe contrast and link-identification findings. */
+.home-premium .sector-bar .wrap>a small{color:#4c6071}
+.home-premium #why .eye{color:#66dce7}
+.home-premium #team .fc .role{color:#965018}
+.home-premium .utility a[href^="tel:"]{color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.home-premium #dock>.b-call{background:#0c5da8!important;color:#fff!important;border-color:#0c5da8!important}
+.home-premium #dock>.b-wa{background:#087e55!important;color:#fff!important;border-color:#087e55!important}
+.home-premium #dock>.btn:focus-visible{outline:3px solid #66dce7!important;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){
+ .home-premium .solution-img img{transition:none!important}
+}
+
+/* Explicit opaque backgrounds for fixed mobile contact actions */
+body.home-premium #dock > a.btn.b-call[data-call]{
+  background-color:#0c5da8!important;background-image:none!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+}
+body.home-premium #dock > a.btn.b-wa[data-wa]{
+  background-color:#087e55!important;background-image:none!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+}
+
+/* Avoid transient low contrast during dock hide/show; hidden actions must not receive focus. */
+body.home-premium #dock{transition:transform .25s ease;opacity:1}
+body.home-premium #dock.hide{visibility:hidden;opacity:1;pointer-events:none}
+@media(prefers-reduced-motion:reduce){body.home-premium #dock{transition:none}}
